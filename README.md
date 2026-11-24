@@ -18,11 +18,8 @@ human approval gates. One source installs into any repo for **VS Code** (`.githu
 Agents hold no product facts. They read the pack (what the product is, what exists, sources of truth, the commands
 that make a change green) and apply only the overlay sections for their role.
 
-Overlays shipped today:
-
-- `ecommerce`: payments, checkout, stock, and marketplace expertise.
-- `market-za`: South Africa (ZAR, POPIA, VAT/CPA/ECTA, local couriers and payment providers).
-- `nextjs-prisma`: Next.js, Prisma, and PostgreSQL conventions.
+Overlays add reusable expertise for a domain, market, or stack; `agent-factory --help` lists them, and `core/overlays/`
+holds them.
 
 ## Install into a repo
 
