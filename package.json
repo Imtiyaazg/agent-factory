@@ -1,0 +1,21 @@
+{
+  "name": "agent-factory",
+  "version": "0.1.0",
+  "description": "Portable agent factory: role agents, blueprint, and overlays installed into any repo for VS Code and Claude Code.",
+  "type": "module",
+  "bin": {
+    "agent-factory": "bin/agent-factory.mjs"
+  },
+  "files": [
+    "bin",
+    "core",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
